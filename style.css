@@ -1,0 +1,23 @@
+.box {
+   position: absolute;
+    background-color: rgb(231, 241, 84);
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    margin: auto;
+    display: flex;
+    animation-name: square ;
+    animation-duration: 2s ;
+    animation-iteration-count: infinite;
+  animation-timing-function: linear;
+} 
+
+@keyframes square {
+    0% {
+        transform: rotate(0deg);
+
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
